@@ -3,7 +3,7 @@ layout: default
 title: ListaNatin Privacy Policy
 description: What ListaNatin collects, why, who else can see it, and your rights.
 permalink: /lista-natin/privacy/
-updated: "[PUBLISH DATE]"
+updated: "December 27, 2026"
 ---
 
 ## 1. Who We Are, and What This Covers
@@ -28,7 +28,7 @@ We collect only what the Service needs to run a paluwagan, to reach you, and to 
 - **The notifications we've sent you.** Each one is stored against your User's id with its title, its message, what kind of notification it is, which Session it belongs to, and whether you've read it — that's how the app can show you a list you've already seen and mark it read.
 - **Your paluwagan activity** — the Sessions you belong to or run, your role in each one, your Contributions (a hulog), your Payout Records (sahod), notes you or others write on a Contribution or on an approval or rejection, invites you send or receive, and a permanent activity log of what happened in each Session.
 - **A proof photo, if you attach one.** It is optional, and only your paluwagan's Session Admin and Session Participants are shown it in the app. It is uploaded only when you send your Contribution. The app first removes its location and other hidden details, but names, account numbers, and anything else you can see in it stay. If you send a rejected Contribution again without a new photo, the earlier one stays on it. We never send a proof photo or its link to PostHog or GlitchTip, and we never write either into our logs.
-- **A problem report, if you send us one.** Tapping "Report a problem" writes a record directly into our own database — the category you picked, whatever you typed in the note field, your app version, and, if you attached one, a photo. Versions of the app from [RELEASE DATE] on remove location and other hidden details from a problem report or safety report photo before uploading it. We may also collect basic device information: platform, operating system version, and device model. The report is tied to your User's id, so it isn't anonymous to us, though Section 6 explains what happens to that link if you later delete your account. A problem report itself holds no record of what you did. When you send one, the app also tries to send its step log separately, unless you have turned the step log off. The step log is described below. We can match the two by your User's id (the id of your account) and the time.
+- **A problem report, if you send us one.** Tapping "Report a problem" writes a record directly into our own database — the category you picked, whatever you typed in the note field, your app version, and, if you attached one, a photo. Versions of the app from December 27, 2026 on remove location and other hidden details from a problem report or safety report photo before uploading it. We may also collect basic device information: platform, operating system version, and device model. The report is tied to your User's id, so it isn't anonymous to us, though Section 6 explains what happens to that link if you later delete your account. A problem report itself holds no record of what you did. When you send one, the app also tries to send its step log separately, unless you have turned the step log off. The step log is described below. We can match the two by your User's id (the id of your account) and the time.
 - **A report or a block, if you're involved in one.** If another member reports something you posted or reports you directly, we keep a record of it — who filed it, what category it falls under, and, for a report about specific content, a copy of that content as it stood when it was reported. A photo attached to a report is stored the same way a problem-report photo is. If you block another member, or another member blocks you, we keep a record of that too. Section 4 explains who can see any of this — and it isn't the person being reported or blocked.
 - **How the app is used.** While you are signed in, we record certain things that happen in the app, from a fixed list. This is on unless you turn it off in Profile.
   - **Screens:** every screen you open, by its name; which steps you reach when you first set up the app or create a paluwagan; and how you leave the first setup. Not which paluwagan or which person a screen showed.
@@ -45,7 +45,7 @@ We collect only what the Service needs to run a paluwagan, to reach you, and to 
 
   GlitchTip sees your phone's IP address whenever the app sends it something, whether an error report or a step log. It shortens the address before keeping it with an error report.
 
-  Versions of the app released before [RELEASE DATE] send crash reports to a different tool, Sentry, until you update. They hold where in the code the crash happened, basic information about your phone and its operating system, a notice each time the app opens or is put aside, and your User's id. Your mobile number, names, notes and photos are stripped out first.
+  Versions of the app released before December 27, 2026 send crash reports to a different tool, Sentry, until you update. They hold where in the code the crash happened, basic information about your phone and its operating system, a notice each time the app opens or is put aside, and your User's id. Your mobile number, names, notes and photos are stripped out first.
 - **A step log, to help us when something goes wrong.** Released builds of the app keep a short list of their recent steps on your phone and send it to GlitchTip. This is on unless you turn it off in Profile. Each step is a fixed code:
   - the screens you open;
   - what you do, such as signing in (and with which sign-in service), filing a hulog, sending a report or blocking someone, and whether it worked, was turned down or failed, with a fixed code for why;
@@ -97,7 +97,7 @@ We do not use any of these for advertising.
 - **Facebook (Meta)** — receives your login request if you sign in with Facebook, and returns your basic profile information to Firebase Authentication as part of that sign-in. Facebook sign-in is currently turned off in the app. We use Facebook for login only — no analytics or advertising events are sent to or from Facebook by the Service.
 - **GlitchTip** — the tool that receives the error reports and the step log described in Section 2, in released builds only. It receives exactly what Section 2 describes: reports of failures in the app and the app's step log, tagged with your User's id if you are signed in, with no names, mobile numbers, or message text. It also sees your phone's IP address, as Section 2 explains.
 - **PostHog** — stores the usage records described in Section 2, on servers in the European Union, and processes them only for us. The app does not connect to PostHog: our own server functions send the records, so PostHog does not receive your IP address or device details from us.
-- **Sentry** — the crash-reporting tool that versions of the app released before [RELEASE DATE] still use until you update, as Section 2 explains.
+- **Sentry** — the crash-reporting tool that versions of the app released before December 27, 2026 still use until you update, as Section 2 explains.
 
 We don't sell your information to anyone, and we don't share it with any advertiser or data broker. No outside service other than those listed here receives your data.
 
@@ -145,7 +145,7 @@ You must be at least 18 years old to use the Service. We don't knowingly collect
 
 We may update this Privacy Policy from time to time — to reflect a change to the Service, to comply with the law, or to describe something more clearly. The version published at this address is always the current one. If a change is significant, we'll make reasonable efforts to let you know inside the app.
 
-Last updated: [PUBLISH DATE].
+Last updated: December 27, 2026.
 
 ## 10. Contact
 
