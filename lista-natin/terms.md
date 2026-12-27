@@ -3,7 +3,7 @@ layout: default
 title: ListaNatin App Terms
 description: The terms that govern use of the ListaNatin app.
 permalink: /lista-natin/terms/
-updated: September 15, 2026
+updated: December 27, 2026
 ---
 
 ## 1. About These App Terms
@@ -42,7 +42,7 @@ Because ListaNatin is not a party to your paluwagan, it does not enforce a Contr
 
 ## 6. Your ListaNatin User
 
-To use the Service, you need a User — the identity ListaNatin recognizes you by. You must be at least 13 years old, and meet any minimum age required to hold an account with our sign-in provider, to use the Service.
+To use the Service, you need a User — the identity ListaNatin recognizes you by. You must be at least 18 years old, and meet any minimum age required to hold an account with our sign-in provider, to use the Service.
 
 Each User belongs to one person. You may not register a User on someone else's behalf, or share one User between two people.
 
@@ -54,9 +54,9 @@ You are responsible for keeping your sign-in secure. If someone else gains acces
 
 A paluwagan on ListaNatin has two roles. Every Session has exactly one Session Admin — the User the Service identifies as that Session's admin — and any number of Session Participants.
 
-**Session Admin.** The Session Admin sets the Session's contribution amount, frequency, and Penalty when the Session is created; these cannot be changed afterward. They write the Session's own Terms and Conditions, approve or reject each Contribution reported to them, can remove or replace a Session Participant, and can close, reactivate, or cancel the Session. A Session Admin owes no Contribution of their own — the Session Admin is never a Session Participant in their own Session.
+**Session Admin.** The Session Admin sets the Session's contribution amount, frequency, and Penalty when the Session is created; these cannot be changed afterward. They write the Session's own Terms and Conditions, approve or reject each Contribution reported to them, can replace a Session Participant, and can close, reactivate, or cancel the Session. A Session Admin owes no Contribution of their own — the Session Admin is never a Session Participant in their own Session.
 
-**Session Participant.** A Session Participant owes Contributions on the schedule the Session Admin set, can incur a Penalty for a late one, and receives a Payout in the Session's payout order. They cannot leave a Session on their own — only the Session Admin can remove them — and cannot deactivate or delete their User while an Active Obligation stands.
+**Session Participant.** A Session Participant owes Contributions on the schedule the Session Admin set, can incur a Penalty for a late one, and receives a Payout in the Session's payout order. They cannot leave a Session on their own — only the Session Admin can replace them — and cannot delete their User while an Active Obligation stands.
 
 ## 8. Contributions, Approval, and Penalties
 
@@ -76,7 +76,7 @@ That amount is calculated, not held. It is the Session's contribution amount mul
 
 A Payout Record has no receipt, confirmation, or status field behind it. The Service has no way to know whether a Payout was actually handed over between members, and cannot represent that a Payout failed even when one did. Where the Service or this document describes a Payout as "released," that means a Payout Record was written and the relevant members were notified — nothing more, and never that ListaNatin moved, held, or delivered any money.
 
-## 10. What You Upload — and What We Collect When You Report a Problem
+## 10. What You Upload, and What We Collect
 
 Content you add to the Service is your own: a note on a Contribution, a proof image or receipt, a note explaining an approval or rejection, or — if you're a Session Admin — your Session's own Terms and Conditions.
 
@@ -86,19 +86,25 @@ Contributions and a Session's activity log are permanent, append-only records. O
 
 Don't upload someone else's private information unless you have the right to share it — for example, another person's GCash details or ID. Content you upload can be reported by other members of the same Session, as described in Section 12.
 
-If you report a problem to us, the Service automatically collects your app version, and may also collect basic device information — platform, operating system version, and device model. This is kept deliberately light: not detailed activity logs, not behavioral tracking. If you attach a photo, the same caution applies as with proof images — please don't capture another member's private information, such as a name, an amount, or a reference number. The full itemized list of what we collect and why lives in our Privacy Policy (https://tanoru-hq.github.io/lista-natin/privacy/).
+If you report a problem to us, the Service automatically collects your app version, and may also collect basic device information — platform, operating system version, and device model. A problem report itself holds no record of what you did. When you send one, the app also tries to send its step log separately, unless you have turned the step log off. The step log is described below. We can match the two by your User's id (the id of your account) and the time. If you attach a photo, the same caution applies as with proof images — please don't capture another member's private information, such as a name, an amount, or a reference number. The full itemized list of what we collect and why lives in our Privacy Policy (https://tanoru-hq.github.io/lista-natin/privacy/).
 
-## 11. Deactivating or Deleting
+We also keep two limited records of how the app is used. Usage records cover what happens while you are signed in: every screen you open; how you sign in and whether your account is new; what you do, such as joining a paluwagan or filing a hulog, and whether it was turned down; how you use notifications; that you sent a problem report; and that you reported or blocked someone, but never whom.
 
-Your User can move through three states: active, deactivated, and deleted. ListaNatin does not hard-delete Users: in every one of these states, your name and your financial and activity history stay intact, because other members' own records depend on them. Deletion does clear a short, specific list of fields, set out below.
+The step log is a list of the app's recent steps, including steps from before you sign in. The app sends it when you do something or something goes wrong, so we can work out what happened.
 
-You can deactivate or delete your User from within the Service, as long as you don't have an Active Obligation outstanding — for example, a cycle that is due with no approved Contribution from you yet. This protects the other members of your paluwagan, whose own records depend on your history being complete.
+Neither one holds your name, mobile number, amounts, proofs or anything you typed. You can turn both off in Profile. When something in the app fails, it also sends an error report, which has no off switch. Our Privacy Policy describes all three.
 
-When you delete your User, six specific fields are cleared: your mobile number, whether that mobile number was verified, your profile photo, your push-notification token, your notification preference, and any sign-in providers linked to it. Your name and your history — your Contributions, your Payouts, and your activity log entries — are kept, because erasing them would leave gaps in records that don't belong only to you.
+## 11. Deleting Your User
+
+Your User is either active or deleted. ListaNatin does not hard-delete Users: in both states, your name and your financial and activity history stay intact, because other members' own records depend on them. Deletion does clear a short, specific list of fields, set out below.
+
+You can delete your User from within the Service, as long as you don't have an Active Obligation outstanding — for example, a cycle that is due with no approved Contribution from you yet. This protects the other members of your paluwagan, whose own records depend on your history being complete.
+
+When you delete your User, six specific fields are cleared: your mobile number, whether that mobile number was verified, your profile photo, your push-notification token, your notification preference, and any sign-in providers linked to it. Your name and your history — your Contributions, your Payouts, and your activity log entries — are kept, because erasing them would leave gaps in records that don't belong only to you. We also delete the usage records tied to your User, within 30 days. Error reports and step logs are not removed one by one. They expire later, as our Privacy Policy describes. The sign-in records Google keeps for the app in Firebase Authentication also stay, and can hold your email address, name, photo and mobile number.
 
 Deleting your User does not block you from signing back in. You can sign in again at any time with the same identity, and you'll be recognized as the same User.
 
-A problem report you've submitted stays in our records for troubleshooting even after you delete your User, but is no longer linked to it.
+A problem report you've submitted stays in our records for troubleshooting even after you delete your User, but we remove the entry that says who sent it. We could still work out that it was yours, for example from a photo you attached or, until the step log expires, from the time. Our Privacy Policy describes this.
 
 ## 12. Acceptable Use
 
@@ -108,7 +114,7 @@ A paluwagan works only because the people in it trust each other — the Service
 
 You're responsible for making sure that using the Service, and running or joining a paluwagan, is lawful wherever you're actually located. ListaNatin doesn't represent that the Service is appropriate, or legally available, in every country.
 
-**Reporting and Blocking.** From within a Session, you can report content — a note, a proof image, or an approval or rejection reason — or report a Session Admin or Session Participant directly. You can also block another User. Blocking stops that User's notes, proof images, and profile photo from showing to you across every paluwagan you share with them, now and in the future; it never changes anyone's Contributions, payout order, or financial record, and you can undo it at any time. We record and review reports, and where warranted, this may lead to a Session Admin removing a participant, or to ListaNatin restricting a User's access to the Service under Section 13.
+**Reporting and Blocking.** From within a Session, you can report content — a note, a proof image, or an approval or rejection reason — or report a Session Admin or Session Participant directly. You can also block another User. Blocking stops that User's notes and proof images from showing to you across every paluwagan you share with them, now and in the future; it never changes anyone's Contributions, payout order, or financial record, and you can undo it at any time. We record and review reports, and where warranted, this may lead to a Session Admin replacing a participant, or to ListaNatin restricting a User's access to the Service under Section 13.
 
 ## 13. Ending or Restricting Access
 
@@ -140,7 +146,7 @@ You agree to hold ListaNatin harmless from any third-party claim, cost, or expen
 
 We may update these App Terms from time to time — to reflect a change to the Service, to comply with the law, or to clarify how something already works. The version shown in the app is always the current one. If you keep using the Service after an update takes effect, that means you accept the updated App Terms.
 
-Last updated: September 15, 2026
+Last updated: December 27, 2026
 
 ## 18. Governing Law, Venue, and Time Limit
 
@@ -150,7 +156,7 @@ Any dispute arising from these App Terms or your use of the Service must be brou
 
 ## 19. Google Play
 
-If you're using the Service through Google Play, Google Play's own Terms of Service apply to you as well, in addition to these App Terms. *[App Store-specific terms will be added before any App Store submission.]*
+If you're using the Service through Google Play, Google Play's own Terms of Service apply to you as well, in addition to these App Terms.
 
 ## 20. Contact
 
@@ -158,4 +164,4 @@ The Service is provided by Earth Jan Baquir Marzan, registered at 1146 Tramo St.
 
 ## 21. Privacy Notice
 
-Our Privacy Policy, at https://tanoru-hq.github.io/lista-natin/privacy/, explains what information we collect and why — including the basic device and app-version information collected automatically when you submit a problem report. The Service relies on Firebase, a Google product, to store and process this information, so some of that processing happens on infrastructure ListaNatin doesn't operate directly.
+Our Privacy Policy, at https://tanoru-hq.github.io/lista-natin/privacy/, explains what information we collect and why — including the basic device and app-version information collected automatically when you submit a problem report, and the usage records, step log and error reports described in Section 10. The Service relies on Firebase, a Google product, and on PostHog and GlitchTip, to store and process this information, so some of that processing happens on infrastructure ListaNatin doesn't operate directly.
